@@ -91,7 +91,7 @@ footer{border-top:1px solid #cbd4dc;color:#64727d}
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
 (async()=>{
- const pdfjs=window['pdfjs-dist/build/pdf'];
+ const pdfjs=window.pdfjsLib;
  if(!pdfjs)return;
  pdfjs.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
  const url='PDF/G%20Arciniegas%20ME%20Design%20Portfolio%202026R1.pdf';
