@@ -23,6 +23,13 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Render original portfolio pages as web images
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils
+          mkdir -p assets/portfolio-pages
+          pdftoppm -jpeg -r 150 -jpegopt quality=88,optimize=y "PDF/G Arciniegas ME Design Portfolio 2026R1.pdf" assets/portfolio-pages/page
+          ls -lh assets/portfolio-pages/
       - name: Configure Pages
         uses: actions/configure-pages@v5
         with:
