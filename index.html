@@ -26,6 +26,42 @@ section{padding:50px 0 80px}.section-head{display:flex;justify-content:space-bet
 footer{padding:30px 0 45px;color:#71859d;font-size:.8rem;border-top:1px solid var(--line);margin-top:70px;display:flex;justify-content:space-between;gap:20px}
 @media(max-width:800px){.hero{grid-template-columns:1fr;padding:65px 0}.visual{min-height:300px}.metrics{grid-template-columns:repeat(2,1fr);margin-bottom:55px}.grid{grid-template-columns:1fr}.about{grid-template-columns:1fr;gap:20px}.section-head{display:block}.section-note{margin-top:14px}.contact{display:block;padding:29px}.contact .btn{display:inline-block;margin-top:20px}.navlinks{gap:13px;font-size:.78rem}}
 @media(max-width:480px){.wrap{width:min(var(--max),calc(100% - 30px))}.navlinks a:nth-child(2){display:none}nav{height:65px}.hero{min-height:0}footer{display:block}footer span{display:block;margin-top:8px}}
+
+/* Scientific portfolio revision */
+:root{--bg:#f3f5f7;--panel:#ffffff;--ink:#18232d;--muted:#5e6b76;--cyan:#176b91;--line:#d6dde3;--max:1160px}
+body{background:#f3f5f7;color:var(--ink);font-family:Inter,Arial,sans-serif;line-height:1.65}
+nav{border-bottom:1px solid #cbd4dc}.brand{letter-spacing:.045em;color:#1d2b36}.brand span{color:#176b91}
+.navlinks{color:#53616c}.navlinks a:hover{color:#176b91}
+.hero{min-height:0;padding:86px 0 72px;grid-template-columns:1fr .34fr;gap:45px}
+.eyebrow,.tag{color:#176b91;letter-spacing:.13em}
+h1{font-size:clamp(2.8rem,6vw,5.2rem);font-weight:650;line-height:1.02;letter-spacing:-.055em;margin:15px 0 24px}
+h1 em{color:#176b91}
+.lead{color:#46545f;font-size:1.08rem}
+.visual{min-height:220px;border-radius:3px;border:1px solid #cbd4dc;background:#e8edf1;display:block}
+.visual:before{content:"ENGINEERING / DESIGN / VALIDATION";position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:22px;color:#526572;font-size:.75rem;letter-spacing:.17em;font-weight:700}
+.visual:after{display:none}.orbit,.core{display:none}.visual-label{display:none}
+.btn{border-radius:3px;border-color:#cbd4dc;color:#243440}.btn.primary{background:#176b91;color:#fff;border-color:#176b91}
+.btn:hover{box-shadow:0 5px 16px #26374618}
+.metrics{gap:0;margin:0 auto 70px;border-top:1px solid #cbd4dc;border-bottom:1px solid #cbd4dc;background:#fff}
+.metric{border:0;border-right:1px solid #e0e5e9;border-radius:0;background:transparent;padding:20px 22px}.metric:last-child{border-right:0}
+.metric strong{color:#176b91;font-size:1.65rem}.metric span{color:#5e6b76}
+section{padding:40px 0 65px}.section-head{border-bottom:1px solid #cbd4dc;padding-bottom:20px;margin-bottom:24px}
+h2{font-weight:620;letter-spacing:-.04em}
+.grid{gap:14px}
+.card{border:1px solid #d3dbe1;border-radius:3px;background:#fff;box-shadow:none}
+.card:hover{transform:translateY(-2px);border-color:#8ba9ba;box-shadow:0 8px 20px #2030400c}
+.project-art{height:175px;padding:18px 20px;border-radius:0;background:#e9eef2;border-bottom:1px solid #d3dbe1}
+.project-art:after{display:none}.project-art span{color:#176b91;font-size:.65rem}
+.project-art b{color:#344653;font-size:1.35rem;font-weight:600;letter-spacing:-.025em}
+.card-body{padding:20px 21px 23px}.card h3{font-weight:650;color:#1e2c36}.card p{color:#596772;font-size:.94rem}
+.about-panel{border-radius:3px;border:1px solid #d3dbe1;background:#fff}
+.skill-list span{border-radius:2px;background:#f2f5f7;border-color:#d8e0e5;color:#42515c}
+.patent{border-left:2px solid #176b91}
+.contact{border-radius:3px;background:#e7edf1;border:1px solid #cbd6de;color:#1d2b36}
+.contact p{color:#52616d}.contact .eyebrow{color:#176b91}
+footer{border-top:1px solid #cbd4dc;color:#64727d}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:58px 0 48px}.visual{min-height:115px}.metrics{margin-bottom:45px}}
+
 </style>
 </head>
 <body><div class="wrap">
