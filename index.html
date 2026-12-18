@@ -91,11 +91,13 @@ footer{border-top:1px solid #cbd4dc;color:#64727d}
 <section id="contact"><div class="contact"><div><div class="eyebrow">Let's build something</div><h2>Have a challenging<br>design problem?</h2><p>For engineering opportunities and collaboration, get in touch.</p></div><a class="btn primary" href="mailto:gear66@gmail.com">Email German&nbsp; ↗</a></div></section>
 <footer><div>© <span id="year"></span> German Arciniegas · Mechanical Design Engineer</div><span>Selected work from the engineering portfolio</span></footer>
 </div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
 (async()=>{
   const canvases=[...document.querySelectorAll('.pdf-page')];
-  const pdfjs=await import('https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js');
+  const pdfjs=window.pdfjsLib;
+  if(!pdfjs) throw new Error('PDF.js library did not load');
   pdfjs.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
   const pdf=await pdfjs.getDocument('PDF/G%20Arciniegas%20ME%20Design%20Portfolio%202026R1.pdf').promise;
   await Promise.all(canvases.map(async canvas=>{
